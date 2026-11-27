@@ -1,29 +1,12 @@
-```typescript
-const aboutMe = {
-  role: "software engineer",
-  location: "seattle, wa",
-  url: "https://jacobbahn.com",
-  tech: { 
-    languages: ["typescript", "go", "python", "c++"],
-    frameworks: ["react", "next.js", "gin"],
-    learning: ["rust", "effect.ts"],
-    editors: ["neovim", "zed"],
-    os: ["macOS", "arch"],
-  },
-};
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./card-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./card-light.svg" />
+  <img alt="Jacob Bahn — software engineer in Seattle building terminal and agentic tools" src="./card-dark.svg" width="100%" />
+</picture>
 
-<!--
-**jacobabahn/jacobabahn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://jacobbahn.com">jacobbahn.com</a> ·
+  <a href="https://github.com/jacobabahn/ai-overview-searxng">ai-overview-searxng</a> ·
+  <a href="https://github.com/jacobabahn/bullpen">bullpen</a> ·
+  <a href="https://github.com/jacobabahn/jj-evolved">jj-evolved</a>
+</p>
